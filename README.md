@@ -31,3 +31,10 @@ check the **Wiki** tab for more details on how everything connects together.
 ## license
 
 released under the MIT License, check [LICENSE](LICENSE) file.
+
+## upcoming features (planned)
+
+these are some things we are planning to add next:
+- **minigames hub integration:** squad ready-up and matchmaking UI right inside the lobby for 1v1, 2v2, 4v4 and hide and seek modes.
+- **better bedrock + companion sync:** smoother crossplay support with the companion app once voice linking and live controls are fixed properly.
+- **more lobby polish:** cleaner party invites and server switching without needing to disconnect back to title screen.
