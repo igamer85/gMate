@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "gmate",
+  "version": "${version}",
+  "name": "gMate",
+  "description": "Social Minecraft lobby, squads, guilds, voice chat & partner SMP hub by EliteCraft. Note: I am not a professional coder — this is a passion project built with love for the Minecraft community, so please report any bugs!",
+  "authors": ["gamer85"],
+  "contact": {
+    "homepage": "https://elitecraft.live"
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "live.elitecraft.gmate.GmateClient"
+    ]
+  },
+  "mixins": [
+    "gmate.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
